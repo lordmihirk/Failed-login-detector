@@ -1,0 +1,4 @@
+ip_address,failed_attempts,targeted_users,first_attempt,last_attempt
+185.220.101.42,8,"git, deploy, test, admin, root, oracle, postgres",Dec 11 08:14:01,Dec 11 08:14:20
+45.155.205.91,6,"backup, root",Dec 11 08:41:05,Dec 11 08:41:18
+103.145.13.78,6,devops,Dec 11 09:02:11,Dec 11 09:02:26

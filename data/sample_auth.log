@@ -1,0 +1,46 @@
+Dec 11 08:01:12 web-srv-01 systemd-logind[712]: New session 14 of user mihir.
+Dec 11 08:01:45 web-srv-01 sshd[2089]: Accepted publickey for mihir from 192.168.1.25 port 54110 ssh2: RSA SHA256:xK9mP2nQ7vL1rT4wZ8yB3cD6fG0hJ5kM
+Dec 11 08:03:19 web-srv-01 sudo:    mihir : TTY=pts/0 ; PWD=/home/mihir ; USER=root ; COMMAND=/usr/bin/systemctl status ssh
+Dec 11 08:05:01 web-srv-01 CRON[2110]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 11 08:05:02 web-srv-01 CRON[2110]: pam_unix(cron:session): session closed for user root
+Dec 11 08:10:14 web-srv-01 sshd[2145]: Failed password for mihir from 192.168.1.25 port 54201 ssh2
+Dec 11 08:10:22 web-srv-01 sshd[2145]: Failed password for mihir from 192.168.1.25 port 54201 ssh2
+Dec 11 08:10:29 web-srv-01 sshd[2145]: Accepted password for mihir from 192.168.1.25 port 54201 ssh2
+Dec 11 08:14:01 web-srv-01 sshd[2201]: Failed password for root from 185.220.101.42 port 41102 ssh2
+Dec 11 08:14:03 web-srv-01 sshd[2203]: Invalid user admin from 185.220.101.42 port 41118 ssh2
+Dec 11 08:14:03 web-srv-01 sshd[2203]: Failed password for invalid user admin from 185.220.101.42 port 41118 ssh2
+Dec 11 08:14:05 web-srv-01 sshd[2205]: Invalid user deploy from 185.220.101.42 port 41134 ssh2
+Dec 11 08:14:05 web-srv-01 sshd[2205]: Failed password for invalid user deploy from 185.220.101.42 port 41134 ssh2
+Dec 11 08:14:08 web-srv-01 sshd[2208]: Invalid user postgres from 185.220.101.42 port 41150 ssh2
+Dec 11 08:14:08 web-srv-01 sshd[2208]: Failed password for invalid user postgres from 185.220.101.42 port 41150 ssh2
+Dec 11 08:14:11 web-srv-01 sshd[2210]: Failed password for root from 185.220.101.42 port 41169 ssh2
+Dec 11 08:14:14 web-srv-01 sshd[2212]: Invalid user oracle from 185.220.101.42 port 41188 ssh2
+Dec 11 08:14:14 web-srv-01 sshd[2212]: Failed password for invalid user oracle from 185.220.101.42 port 41188 ssh2
+Dec 11 08:14:17 web-srv-01 sshd[2214]: Invalid user git from 185.220.101.42 port 41205 ssh2
+Dec 11 08:14:17 web-srv-01 sshd[2214]: Failed password for invalid user git from 185.220.101.42 port 41205 ssh2
+Dec 11 08:14:20 web-srv-01 sshd[2216]: Invalid user test from 185.220.101.42 port 41221 ssh2
+Dec 11 08:14:20 web-srv-01 sshd[2216]: Failed password for invalid user test from 185.220.101.42 port 41221 ssh2
+Dec 11 08:14:21 web-srv-01 sshd[2216]: Connection closed by invalid user test 185.220.101.42 port 41221 [preauth]
+Dec 11 08:22:10 web-srv-01 sshd[2301]: Invalid user ubuntu from 91.199.212.52 port 59012 ssh2
+Dec 11 08:22:10 web-srv-01 sshd[2301]: Failed password for invalid user ubuntu from 91.199.212.52 port 59012 ssh2
+Dec 11 08:22:15 web-srv-01 sshd[2304]: Failed password for root from 91.199.212.52 port 59044 ssh2
+Dec 11 08:22:19 web-srv-01 sshd[2306]: Invalid user support from 91.199.212.52 port 59071 ssh2
+Dec 11 08:22:19 web-srv-01 sshd[2306]: Failed password for invalid user support from 91.199.212.52 port 59071 ssh2
+Dec 11 08:30:01 web-srv-01 CRON[2350]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 11 08:30:02 web-srv-01 CRON[2350]: pam_unix(cron:session): session closed for user root
+Dec 11 08:41:05 web-srv-01 sshd[2410]: Failed password for root from 45.155.205.91 port 33412 ssh2
+Dec 11 08:41:07 web-srv-01 sshd[2412]: Failed password for root from 45.155.205.91 port 33428 ssh2
+Dec 11 08:41:09 web-srv-01 sshd[2414]: Failed password for root from 45.155.205.91 port 33441 ssh2
+Dec 11 08:41:12 web-srv-01 sshd[2416]: Failed password for root from 45.155.205.91 port 33455 ssh2
+Dec 11 08:41:15 web-srv-01 sshd[2418]: Failed password for root from 45.155.205.91 port 33479 ssh2
+Dec 11 08:41:18 web-srv-01 sshd[2420]: Invalid user backup from 45.155.205.91 port 33492 ssh2
+Dec 11 08:41:18 web-srv-01 sshd[2420]: Failed password for invalid user backup from 45.155.205.91 port 33492 ssh2
+Dec 11 08:41:20 web-srv-01 sshd[2422]: Disconnected from authenticating user root 45.155.205.91 port 33510 [preauth]
+Dec 11 09:02:11 web-srv-01 sshd[2501]: Failed password for devops from 103.145.13.78 port 49811 ssh2
+Dec 11 09:02:14 web-srv-01 sshd[2503]: Failed password for devops from 103.145.13.78 port 49825 ssh2
+Dec 11 09:02:17 web-srv-01 sshd[2505]: Failed password for devops from 103.145.13.78 port 49840 ssh2
+Dec 11 09:02:20 web-srv-01 sshd[2507]: Failed password for devops from 103.145.13.78 port 49854 ssh2
+Dec 11 09:02:23 web-srv-01 sshd[2509]: Failed password for devops from 103.145.13.78 port 49868 ssh2
+Dec 11 09:02:26 web-srv-01 sshd[2511]: Failed password for devops from 103.145.13.78 port 49882 ssh2
+Dec 11 09:02:31 web-srv-01 sshd[2513]: Accepted password for devops from 103.145.13.78 port 49901 ssh2
+Dec 11 09:02:35 web-srv-01 sudo:   devops : TTY=pts/1 ; PWD=/home/devops ; USER=root ; COMMAND=/bin/cat /etc/shadow
